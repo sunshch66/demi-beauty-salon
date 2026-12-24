@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>黛咪美學時尚館 Demi Beauty Salon｜高雄左營美甲・手足保養・護膚・輕星粉霧眉</title>
+  <meta
+    name="description"
+    content="黛咪美學時尚館位於高雄市左營區子華路125號（近高雄巨蛋・自由商圈），採一對一專屬預約客製化服務。站內完整收錄美甲、手足保養、護膚與輕星粉霧眉真實照片與實拍影片。"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Noto+Sans+TC:wght@300;400;500;600&family=Noto+Serif+TC:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="notice-strip">
+    高雄左營・一對一專屬預約客製化服務 ｜ 左營區子華路 125 號（近巨蛋・自由商圈） ｜ 預約專線：0981-935-935（小瑜） / 0912-778-774
+  </div>
+
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="wrap header-inner">
+      <a href="#top" class="brand-link" aria-label="黛咪美學時尚館首頁">
+        <img src="assets/demi/logo-purple.jpg" alt="黛咪美學時尚館 Logo" class="brand-logo-img" />
+        <span class="brand-name-wrap">
+          <span class="brand-name-zh">黛咪美學時尚館</span>
+          <span class="brand-name-en">Demi Beauty Salon</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="網站導覽">
+        <a href="#about">關於黛咪</a>
+        <a href="#nails">美甲作品</a>
+        <a href="#footcare">手足保養</a>
+        <a href="#skincare">護膚管理</a>
+        <a href="#brows">輕星粉霧眉</a>
+        <a href="#offers">季節禮遇</a>
+        <a href="#faq">常見問題</a>
+        <a href="#consult">預約諮詢</a>
+      </nav>
+
+      <div class="header-right">
+        <button
+          type="button"
+          class="music-btn"
+          id="headerMusicToggle"
+          aria-pressed="false"
+          aria-label="背景音樂開關（預設關閉）"
+        >
+          <span class="eq-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span class="music-label">音樂 關</span>
+        </button>
+
+        <a href="#consult" class="btn btn-mauve btn-sm">立即預約</a>
+
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="展開選單" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-top-grid">
+          <div>
+            <div class="eyebrow">Kaohsiung Zuoying · Bespoke Beauty Salon</div>
+            <h1 class="hero-title">
+              溫馨、舒適、一對一，<br />
+              陪妳把日常照顧得<br />
+              剛剛好又很漂亮。
+            </h1>
+            <p class="hero-desc">
+              高雄左營<strong>黛咪美學時尚館</strong>採全面預約制，沒有倉促與推銷壓力。全站完整收錄本店真實<strong>美甲、手足保養、護膚、霧眉</strong>高畫質作品照片與實拍影片，不必跳轉外部平台就能慢慢逛、直接站內播放。
+            </p>
+            <div class="hero-cta-row">
+              <a href="#nails" class="btn btn-mauve">瀏覽四大作品專區</a>
+              <a href="#consult" class="btn btn-outline">填寫預約諮詢單</a>
+            </div>
+            <div class="hero-audio-note">
+              <span>背景音樂預設關閉（播放影片時會自動暫停），需要請</span>
+              <button type="button" id="heroMusicBtn">點此開啟音樂</button>
+            </div>
+          </div>
+
+          <div class="hero-env-card">
+            <img src="assets/demi/nail-purple-party.jpg" alt="黛咪美學時尚館 Purple Party 紫色閃耀凝膠美甲實拍" />
+            <div class="hero-env-caption">
+              <div>
+                <strong>黛咪美學時尚館・高雄左營</strong>
+                <span>子華路 125 號（孟子路與子華路口「周燒肉飯」轉入右手邊）</span>
+              </div>
+              <a href="#visit" class="btn btn-soft btn-sm">交通地圖</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 四大核心專區快速導覽（真實代表圖） -->
+        <div class="hero-dock" id="heroDock"></div>
+      </div>
+    </section>
+
+    <!-- 關於黛咪 & 服務流程 -->
+    <section class="section section-white" id="about">
+      <div class="wrap">
+        <div class="story-grid">
+          <div class="story-media">
+            <div class="fb-banner-card">
+              <img src="assets/demi/fb-cover.jpg" alt="黛咪美學時尚館官方服務橫幅" />
+            </div>
+            <div class="seal-strip">
+              <img src="assets/demi/logo-gold.jpg" alt="黛咪官方金色圓形徽章" />
+              <div>
+                <strong>一對一客製化服務・不趕場、不強迫推銷</strong>
+                <span>每一次來訪都先坐下來聊聊妳的膚況、甲況與喜好，找到最適合當下的照顧方式。</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="story-copy">
+            <div class="eyebrow">Welcome to Demi</div>
+            <h2 class="sec-title">專業客製化、溫馨如家的美學空間</h2>
+            <p>
+              每位妞兒來到黛咪的原因都不同：有人想在換季時好好清理粉刺、養出透亮底妝；有人是即將生產的孕媽咪，希望舒緩雙腳水腫與乾裂；也有人期待一副耐看顯白的凝膠美甲，或讓素顏也有精神的輕星粉霧眉。
+            </p>
+            <p>
+              因此我們堅持一對一專屬預約，把時間完整留給妳。從前置清潔消毒、細節評估到居家保養叮嚀，每個環節都溫柔且紮實。
+            </p>
+          </div>
+        </div>
+
+        <div class="journey-strip" id="journeyStrip"></div>
+      </div>
+    </section>
+
+    <!-- 專區一：美甲作品（含豐富實拍照片與影片） -->
+    <section class="section section-linen" id="nails">
+      <div class="wrap">
+        <div class="sec-head">
+          <div class="sec-head-text">
+            <div class="eyebrow">01 · Gel Nails & Swatches</div>
+            <h2 class="sec-title">凝膠美甲・穿戴甲・實拍色卡</h2>
+            <p class="sec-lead">
+              完整收錄本店實拍美甲高畫質照片與動態影片！點擊任一卡片即可<strong>直接在站內播放高畫質影片或放大檢視細節</strong>，不需跳轉外部網站。
+            </p>
+          </div>
+          <div class="filter-row" id="nailsFilters">
+            <button type="button" class="filter-pill active" data-filter="all">全部作品</button>
+            <button type="button" class="filter-pill" data-filter="video">實拍影片</button>
+            <button type="button" class="filter-pill" data-filter="photo">高畫質照片</button>
+            <button type="button" class="filter-pill" data-filter="swatch">實拍色卡</button>
+          </div>
+        </div>
+
+        <div class="service-overview-bar" id="nailsServices"></div>
+        <div class="media-grid" id="nailsGrid"></div>
+      </div>
+    </section>
+
+    <!-- 專區二：手足保養（含站內動態賞析播放器與高畫質前後對比） -->
+    <section class="section section-white" id="footcare">
+      <div class="wrap">
+        <div class="sec-head">
+          <div class="sec-head-text">
+            <div class="eyebrow">02 · Hand, Foot & Mom Care</div>
+            <h2 class="sec-title">手足深層保養・孕媽咪嫩足・問題甲調理</h2>
+            <p class="sec-lead">
+              專為久站上班族、孕媽咪與有乾裂厚繭、凍甲／崁甲困擾的女孩打造。透過下方<strong>站內動態賞析播放器</strong>與真實紀錄照，完整感受黛咪的細緻手法。
+            </p>
+          </div>
+          <button type="button" class="btn btn-mauve btn-sm" data-quick-consult="手足深層保養 / 孕媽咪嫩足護理">
+            預約手足保養
+          </button>
+        </div>
+
+        <div class="service-overview-bar" id="footServices"></div>
+        <div id="footCinema"></div>
+        <div class="media-grid cols-3" id="footGrid"></div>
+      </div>
+    </section>
+
+    <!-- 專區三：護膚管理（含實拍影片 + 白妍光耀 + 清粉刺前後對比 + comfort zone） -->
+    <section class="section section-linen" id="skincare">
+      <div class="wrap">
+        <div class="sec-head">
+          <div class="sec-head-text">
+            <div class="eyebrow">03 · Skin Care & Comfort Zone</div>
+            <h2 class="sec-title">問題肌管理・手工清粉刺・義大利護膚</h2>
+            <p class="sec-lead">
+              嚴選義大利專業沙龍品牌 <strong>[ comfort zone ]</strong> 搭配細緻低壓手工清粉刺，涵蓋痘肌調理、白妍光耀 35% 液態光子與婚前密集保養。影片與照片皆可在站內直接觀看。
+            </p>
+          </div>
+          <div class="filter-row" id="skinFilters">
+            <button type="button" class="filter-pill active" data-filter="all">全部項目</button>
+            <button type="button" class="filter-pill" data-filter="video">實拍影片</button>
+            <button type="button" class="filter-pill" data-filter="photo">護理與對比照</button>
+          </div>
+        </div>
+
+        <div class="service-overview-bar" id="skinServices"></div>
+        <div class="media-grid" id="skinGrid"></div>
+      </div>
+    </section>
+
+    <!-- 專區四：輕星粉霧眉 & 角蛋白美睫（含站內動態賞析播放器與高畫質作品） -->
+    <section class="section section-sage" id="brows">
+      <div class="wrap">
+        <div class="sec-head">
+          <div class="sec-head-text">
+            <div class="eyebrow">04 · Powder Mist Brows & Lash Lift</div>
+            <h2 class="sec-title">黛咪手作輕星粉霧眉・角蛋白美睫</h2>
+            <p class="sec-lead">
+              以「幾乎零結痂、細膩通透、專屬眉型客製」深受好評。可透過下方動態賞析播放器逐張瀏覽真實霧眉梯度暈染與韓國角蛋白毛流作品。
+            </p>
+          </div>
+          <button type="button" class="btn btn-mauve btn-sm" data-quick-consult="黛咪手作輕星粉霧眉（專屬眉型設計）">
+            預約霧眉諮詢
+          </button>
+        </div>
+
+        <div class="service-overview-bar" id="browServices"></div>
+        <div id="browCinema"></div>
+        <div class="media-grid cols-3" id="browGrid"></div>
+      </div>
+    </section>
+
+    <!-- 季節限定保養與禮盒禮遇 -->
+    <section class="section section-white" id="offers">
+      <div class="wrap">
+        <div class="sec-head center">
+          <div class="eyebrow">Seasonal Promotions</div>
+          <h2 class="sec-title">季節保養與禮盒優惠</h2>
+          <p class="sec-lead">
+            真實整理自黛咪官方最新秋冬護膚課程與 [ comfort zone ] 聖誕限定禮盒優惠，點擊即可直接於站內播放實拍影片或加入預約單詢問。
+          </p>
+        </div>
+        <div class="offers-grid" id="offersGrid"></div>
+      </div>
+    </section>
+
+    <!-- 常見問題 -->
+    <section class="section section-mauve" id="faq">
+      <div class="wrap">
+        <div class="sec-head center">
+          <div class="eyebrow">Frequently Asked Questions</div>
+          <h2 class="sec-title">預約前常見問題</h2>
+          <p class="sec-lead">
+            第一次來黛咪也不用緊張，這裡整理了大家最常詢問的幾個小問題。
+          </p>
+        </div>
+        <div class="faq-list" id="faqList"></div>
+      </div>
+    </section>
+
+    <!-- 一對一客製預約諮詢單 -->
+    <section class="section section-linen" id="consult">
+      <div class="wrap">
+        <div class="sec-head">
+          <div class="sec-head-text">
+            <div class="eyebrow">One-on-One Reservation</div>
+            <h2 class="sec-title">一對一客製預約單</h2>
+            <p class="sec-lead">
+              勾選想詢問的項目與備註，一鍵複製完整訊息，即可透過電話、WhatsApp 或訊息與小瑜預約屬於妳的放鬆時光。
+            </p>
+          </div>
+        </div>
+
+        <div class="consult-grid">
+          <div class="consult-sheet" id="consultSheet"></div>
+
+          <aside class="consult-card" aria-label="預約內容預覽">
+            <h3>我的預約備忘單</h3>
+            <p class="consult-card-note">
+              全面採預約制，忙碌中若未即時接聽，歡迎先複製留言給我們喔。
+            </p>
+            <div class="selected-preview" id="selectedPreview">尚未勾選項目，也可以直接填寫想詢問的問題。</div>
+            <div class="consult-fields">
+              <input type="text" id="guestName" placeholder="怎麼稱呼妳？（例：小潔）" />
+              <input type="text" id="guestTime" placeholder="方便的日期與時段（例：本週六下午 2 點）" />
+              <textarea id="guestNote" placeholder="備註：是否需卸甲、膚況／孕期／凍甲狀況或其他客製需求…"></textarea>
+            </div>
+            <div class="consult-buttons">
+              <button type="button" class="btn btn-mauve" id="copyConsultBtn">複製預約訊息</button>
+              <a href="tel:0981935935" class="btn btn-rose">撥打預約專線 0981-935-935（小瑜）</a>
+              <a href="https://wa.me/886981935935" target="_blank" rel="noopener noreferrer" class="btn btn-soft">WhatsApp 聯繫</a>
+              <a href="https://m.me/Demi.shop/" target="_blank" rel="noopener noreferrer" class="btn btn-soft">FB Messenger 私訊</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 高雄左營交通與地圖 -->
+    <section class="section section-white" id="visit">
+      <div class="wrap">
+        <div class="sec-head">
+          <div class="sec-head-text">
+            <div class="eyebrow">Visit & Contact</div>
+            <h2 class="sec-title">高雄左營・交通與聯絡資訊</h2>
+            <p class="sec-lead">
+              鄰近高雄巨蛋與自由商圈，孟子路與子華路口「周燒肉飯」轉進來右手邊即可抵達。
+            </p>
+          </div>
+        </div>
+
+        <div class="visit-grid">
+          <div class="visit-info">
+            <div>
+              <div class="eyebrow">Demi Beauty Salon</div>
+              <h3 class="sec-title" style="font-size: 1.5rem;">黛咪美學時尚館</h3>
+              <div class="visit-rows" id="visitRows"></div>
+            </div>
+            <div class="visit-links">
+              <a href="https://www.google.com/maps/search/?api=1&query=高雄市左營區子華路125號" target="_blank" rel="noopener noreferrer" class="btn btn-mauve btn-sm">開啟地圖導航</a>
+              <a href="tel:0912778774" class="btn btn-soft btn-sm">門市專線 0912-778-774</a>
+              <a href="https://www.facebook.com/Demi.Shop/" target="_blank" rel="noopener noreferrer" class="btn btn-soft btn-sm">Facebook</a>
+              <a href="https://www.instagram.com/demi0168/" target="_blank" rel="noopener noreferrer" class="btn btn-soft btn-sm">Instagram</a>
+            </div>
+          </div>
+
+          <div class="visit-map">
+            <iframe
+              title="黛咪美學時尚館 高雄市左營區子華路125號 地圖"
+              src="https://www.google.com/maps?q=高雄市左營區子華路125號&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <img src="assets/demi/logo-purple.jpg" alt="黛咪美學時尚館" class="footer-logo" />
+      <div class="footer-title">黛咪美學時尚館</div>
+      <div class="footer-meta">高雄市左營區子華路 125 號 ｜ 0981-935-935（小瑜） / 0912-778-774 ｜ 全面一對一預約制</div>
+      <div class="footer-nav">
+        <a href="#nails">美甲作品</a>
+        <a href="#footcare">手足保養</a>
+        <a href="#skincare">護膚管理</a>
+        <a href="#brows">輕星粉霧眉</a>
+        <a href="#offers">季節禮遇</a>
+        <a href="#faq">常見問題</a>
+        <a href="#consult">預約諮詢</a>
+      </div>
+      <div class="footer-copy">© 2026 黛咪美學時尚館 Demi Beauty Salon ｜ 高雄左營區子華路 125 號</div>
+    </div>
+  </footer>
+
+  <!-- 左下角音樂開關（預設關閉） -->
+  <div class="music-bar" role="region" aria-label="背景音樂開關">
+    <button type="button" class="music-bar-toggle" id="floatMusicToggle" aria-pressed="false">
+      <span class="eq-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span id="floatMusicBtnText">開啟音樂</span>
+    </button>
+    <span class="music-bar-text" id="floatMusicStatus">音樂預設關閉</span>
+    <input type="range" min="0" max="1" step="0.05" value="0.35" class="music-vol hidden" id="musicVolume" aria-label="音量調整" />
+  </div>
+
+  <!-- 右下角快速預約 -->
+  <a href="#consult" class="float-book">填寫預約諮詢</a>
+
+  <!-- 站內高畫質圖片＋影片播放器（零外部跳轉） -->
+  <div class="cinema-modal" id="cinemaModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modalClose" aria-label="關閉">×</button>
+      <div class="modal-stage" id="modalStage">
+        <button type="button" class="modal-nav prev" id="modalPrev" aria-label="上一個作品">‹</button>
+        <div id="modalMediaHost" style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;"></div>
+        <button type="button" class="modal-nav next" id="modalNext" aria-label="下一個作品">›</button>
+      </div>
+      <div class="modal-body">
+        <div class="eyebrow" id="modalCat">CATEGORY</div>
+        <h3 class="sec-title" id="modalTitle" style="font-size:1.42rem;margin-bottom:6px;"></h3>
+        <div class="modal-counter" id="modalCounter"></div>
+        <p class="modal-caption" id="modalCaption"></p>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-mauve btn-sm" id="modalAddConsult">加入預約單詢問</button>
+          <button type="button" class="btn btn-soft btn-sm" id="modalCloseAlt">繼續瀏覽</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="music.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
