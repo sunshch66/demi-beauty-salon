@@ -9,6 +9,7 @@
 
   let activeNailFilter = "all";
   let activeSkinFilter = "all";
+  let activeBrowFilter = "all";
   let modalPlaylist = [];
   let modalIndex = 0;
   let resumeMusicAfterVideo = false;
@@ -109,18 +110,12 @@
     }
   }
 
-  /* ---------- Reusable Overview Chips & Media Grid ---------- */
+  /* ---------- Reusable Compact Service Pills & Media Grid ---------- */
   function renderServiceBar(selector, items) {
     const el = $(selector);
     if (!el) return;
     el.innerHTML = items
-      .map(
-        (s) => `
-        <div class="svc-chip">
-          <h4>${s.title}</h4>
-          <p>${s.desc}</p>
-        </div>`
-      )
+      .map((s) => `<span class="svc-pill" title="${s.desc}">${s.title}</span>`)
       .join("");
   }
 
@@ -287,6 +282,23 @@
     });
   }
 
+  function renderBrowGrid() {
+    const browGrid = $("#browGrid");
+    if (!browGrid) return;
+    const list =
+      activeBrowFilter === "all"
+        ? data.brows.media
+        : data.brows.media.filter((m) => m.filter === activeBrowFilter);
+
+    browGrid.innerHTML = list.map((m) => buildMediaCardHtml(m, true)).join("");
+    browGrid.querySelectorAll(".media-card").forEach((card) => {
+      card.addEventListener("click", () => {
+        const idx = list.findIndex((x) => x.id === card.dataset.mediaId);
+        openModal(list, idx, "輕星粉霧眉・美睫");
+      });
+    });
+  }
+
   function renderFootAndBrows() {
     renderServiceBar("#footServices", data.footcare.services);
     createCinemaReel("#footCinema", data.footcare.media, "手足保養", "手足保養・孕媽咪嫩足");
@@ -303,16 +315,7 @@
 
     renderServiceBar("#browServices", data.brows.services);
     createCinemaReel("#browCinema", data.brows.media, "輕星粉霧眉・角蛋白美睫", "輕星粉霧眉・美睫");
-    const browGrid = $("#browGrid");
-    if (browGrid) {
-      browGrid.innerHTML = data.brows.media.map((m) => buildMediaCardHtml(m, true)).join("");
-      browGrid.querySelectorAll(".media-card").forEach((card) => {
-        card.addEventListener("click", () => {
-          const idx = data.brows.media.findIndex((x) => x.id === card.dataset.mediaId);
-          openModal(data.brows.media, idx, "輕星粉霧眉・美睫");
-        });
-      });
-    }
+    renderBrowGrid();
   }
 
   /* ---------- Seasonal Offers (In-page Video, Zero Jump) ---------- */
@@ -648,6 +651,10 @@
     renderNails();
   });
   renderFootAndBrows();
+  initFilterPills("#browFilters", (f) => {
+    activeBrowFilter = f;
+    renderBrowGrid();
+  });
   renderSkincare();
   initFilterPills("#skinFilters", (f) => {
     activeSkinFilter = f;

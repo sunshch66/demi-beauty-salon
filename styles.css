@@ -419,36 +419,34 @@ button {
   font-size: 0.76rem;
 }
 
-/* 4-Category Visual Quick Dock */
+/* 4-Category Visual Quick Dock (Vertical Editorial Cards, 2x2 on Mobile) */
 .hero-dock {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 18px;
+  gap: 16px;
 }
 
 .dock-card {
   display: flex;
-  align-items: center;
-  gap: 14px;
-  padding: 12px;
+  flex-direction: column;
+  padding: 0;
   background: var(--white);
   border: 1px solid var(--rule);
-  border-radius: var(--radius);
+  border-radius: 10px;
+  overflow: hidden;
   transition: border-color 0.22s ease, transform 0.22s ease, box-shadow 0.22s ease;
 }
 
 .dock-card:hover {
   border-color: var(--mauve);
-  transform: translateY(-2px);
-  box-shadow: 0 10px 24px rgba(49, 40, 43, 0.06);
+  transform: translateY(-3px);
+  box-shadow: 0 12px 26px rgba(49, 40, 43, 0.08);
 }
 
 .dock-thumb {
-  width: 72px;
-  height: 72px;
-  border-radius: 6px;
+  width: 100%;
+  aspect-ratio: 4 / 3;
   overflow: hidden;
-  flex-shrink: 0;
   background: var(--linen);
 }
 
@@ -456,26 +454,42 @@ button {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  transition: transform 0.45s ease;
+}
+
+.dock-card:hover .dock-thumb img {
+  transform: scale(1.04);
+}
+
+.dock-meta {
+  padding: 12px 14px 14px;
 }
 
 .dock-meta strong {
   display: block;
   font-family: var(--font-serif);
-  font-size: 1rem;
+  font-size: 1.02rem;
   color: var(--ink);
+  font-weight: 600;
 }
 
 .dock-meta span {
   display: block;
   font-size: 0.76rem;
   color: var(--muted);
-  margin-top: 2px;
+  margin-top: 3px;
+  line-height: 1.4;
 }
 
 /* ---------- Generic Section ---------- */
 .section {
-  padding: 82px 0;
+  padding: 76px 0;
   border-bottom: 1px solid var(--rule);
+  scroll-margin-top: 86px;
+}
+
+section[id] {
+  scroll-margin-top: 86px;
 }
 
 .section-white { background: var(--white); }
@@ -619,41 +633,33 @@ button {
   line-height: 1.72;
 }
 
-/* ---------- Service Info Strip inside each of 4 Chapters ---------- */
-.service-overview-bar {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 14px;
-  margin-bottom: 28px;
+/* ---------- Compact Inline Service Tags Strip ---------- */
+.service-tags-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
 }
 
-.svc-chip {
-  padding: 16px 18px;
-  background: var(--white);
+.svc-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.85);
   border: 1px solid var(--rule);
-  border-radius: var(--radius);
+  color: var(--ink);
+  font-size: 0.78rem;
+  font-weight: 500;
+  white-space: nowrap;
 }
 
-.svc-chip h4 {
-  font-family: var(--font-serif);
-  font-size: 0.96rem;
-  color: var(--mauve);
-  margin: 0 0 4px;
-  font-weight: 600;
-}
-
-.svc-chip p {
-  font-size: 0.8rem;
-  color: var(--muted);
-  margin: 0;
-  line-height: 1.6;
-}
-
-/* Filter Pills */
+/* Filter Row directly above Media Grid */
 .filter-row {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
+  margin-bottom: 20px;
 }
 
 .filter-pill {
@@ -1476,8 +1482,7 @@ button {
   }
   .consult-card { position: static; }
   .hero-dock,
-  .journey-strip,
-  .service-overview-bar {
+  .journey-strip {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .media-grid {
@@ -1514,19 +1519,60 @@ button {
   }
 }
 
-@media (max-width: 600px) {
+@media (max-width: 640px) {
   .header-right .btn-mauve { display: none; }
-  .section { padding: 58px 0; }
-  .hero { padding: 38px 0 50px; }
-  .hero-dock,
-  .journey-strip,
-  .service-overview-bar,
+  .section {
+    padding: 48px 0;
+    scroll-margin-top: 76px;
+  }
+  section[id] { scroll-margin-top: 76px; }
+  .hero { padding: 28px 0 42px; }
+  .hero-top-grid { gap: 28px; margin-bottom: 28px; }
+  .hero-dock {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .dock-meta { padding: 10px 10px 11px; }
+  .dock-meta strong { font-size: 0.94rem; }
+  .dock-meta span { font-size: 0.7rem; }
+
+  .sec-head { margin-bottom: 20px; gap: 12px; }
+  .sec-title { font-size: 1.48rem; }
+  .service-tags-row { gap: 6px; margin-top: 10px; }
+  .svc-pill { font-size: 0.72rem; padding: 4px 10px; }
+  .filter-row { gap: 6px; margin-bottom: 16px; }
+  .filter-pill { padding: 6px 13px; font-size: 0.78rem; }
+
+  /* 2-Column Boutique Lookbook Grid on Mobile */
   .media-grid,
-  .media-grid.cols-3,
+  .media-grid.cols-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .media-body { padding: 9px 10px 11px; }
+  .media-title { font-size: 0.84rem; line-height: 1.38; }
+  .media-sub { font-size: 0.66rem; }
+  .media-hint { display: none; }
+  .media-badge { font-size: 0.62rem; padding: 2px 7px; top: 7px; left: 7px; }
+  .play-disc { width: 38px; height: 38px; font-size: 0.88rem; }
+
+  .journey-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    padding-top: 26px;
+  }
+  .journey-step { padding: 14px 12px; }
+  .journey-step h3 { font-size: 0.92rem; }
+  .journey-step p { font-size: 0.74rem; }
+
+  .cinema-info { padding: 20px 18px; }
+  .cinema-info h3 { font-size: 1.15rem; }
+
   .offers-grid,
   .consult-checks {
     grid-template-columns: 1fr;
   }
-  .music-bar-text { display: none; }
-  .float-book { padding: 10px 15px; font-size: 0.8rem; }
+  /* Hide duplicate bottom-left music bar on mobile (header already has toggle) */
+  .music-bar { display: none; }
+  .float-book { padding: 10px 16px; font-size: 0.82rem; right: 14px; bottom: 14px; }
 }

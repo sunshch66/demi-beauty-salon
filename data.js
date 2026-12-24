@@ -29,25 +29,25 @@ window.DEMI_DATA = {
     {
       href: "#nails",
       title: "凝膠美甲",
-      meta: "10 支影片・實拍作品與色卡",
+      meta: "10 支影片・6 張高畫質",
       image: "assets/demi/nail-purple-party.jpg"
     },
     {
       href: "#footcare",
       title: "手足保養",
-      meta: "孕媽咪嫩足・動態賞析與對比",
+      meta: "動態賞析・4 組對比實拍",
       image: "assets/demi/foot-pregnant-wax.jpg"
     },
     {
       href: "#skincare",
       title: "護膚管理",
-      meta: "4 支影片・清粉刺與義大利護膚",
+      meta: "4 支影片・6 張護理實拍",
       image: "assets/demi/skin-bright-poster.jpg"
     },
     {
       href: "#brows",
       title: "輕星粉霧眉",
-      meta: "專屬眉型設計・角蛋白美睫",
+      meta: "動態賞析・12 張實拍作品",
       image: "assets/demi/brow-star-mist.jpg"
     }
   ],
@@ -311,31 +311,73 @@ window.DEMI_DATA = {
     ],
     media: [
       {
-        id: "b-p1", type: "photo", tag: "招牌霧眉", date: "2020 / 05",
+        id: "b-p1", type: "photo", filter: "mist", tag: "招牌霧眉", date: "2020 / 05",
         title: "輕星粉霧眉｜幾乎零結痂・專屬客製",
         src: "assets/demi/brow-star-mist.jpg",
         caption: "裸妝半永久輕星粉霧眉，幾乎零結痂、居家超好照顧，讓妳每天多睡 10 分鐘也有自然好氣色。"
       },
       {
-        id: "b-p2", type: "photo", tag: "霧眉作品", date: "2024 / 06",
+        id: "b-p2", type: "photo", filter: "mist", tag: "自然粉霧眉", date: "2024 / 06",
         title: "黛咪手作霧眉｜如霧般輕盈柔和",
         src: "assets/demi/brow-handmade.jpg",
         caption: "專業設計專屬妳的眉型與色調，細膩霧感不死黑、不僵硬，遠看近看都自然耐看。"
       },
       {
-        id: "b-p3", type: "photo", tag: "自然微妝派", date: "2023 / 11",
+        id: "b-p3", type: "photo", filter: "mist", tag: "自然粉霧眉", date: "2023 / 11",
         title: "年度補眉型・細膩通透開運眉（作品 1）",
         src: "assets/demi/brow-natural-1.jpg",
         caption: "剛完成即呈現自然柔和效果，眉頭從淺到深自然漸變暈染，毫無尷尬蠟筆眉期。"
       },
       {
-        id: "b-p4", type: "photo", tag: "自然微妝派", date: "2023 / 11",
+        id: "b-p4", type: "photo", filter: "mist", tag: "自然粉霧眉", date: "2023 / 11",
         title: "裸妝霧眉梯度暈染（作品 2）",
         src: "assets/demi/brow-natural-2.jpg",
         caption: "依據每位女孩的五官比例微調眉峰與眉尾弧度，襯托溫柔氣質與好精神。"
       },
       {
-        id: "b-p5", type: "photo", tag: "角蛋白美睫", date: "2020 / 05",
+        id: "b-p5", type: "photo", filter: "mist", tag: "細節特寫", date: "2023 / 07",
+        title: "老師親做細節特寫｜俐落自然毛流",
+        src: "assets/demi/brow-artist-self.jpg",
+        caption: "從眉頭漸層到眉尾收尖都堅持細緻質感，自己也安心使用的專業色料與手藝。"
+      },
+      {
+        id: "b-p6", type: "photo", filter: "fix", tag: "對比實拍", date: "2022 / 12",
+        title: "純手作漸變粉霧眉 vs 他店霧眉對比",
+        src: "assets/demi/brow-compare-vs.jpg",
+        caption: "沒有比較就沒有傷害！黛咪純手作細緻漸變，幫妳補救不均勻眉型，自然呈現裸妝派質感。"
+      },
+      {
+        id: "b-p7", type: "photo", filter: "fix", tag: "改眉對比", date: "2022 / 07",
+        title: "多年褪色藍眉改眉（四格前後對比）",
+        src: "assets/demi/brow-fix-blue.jpg",
+        caption: "針對多年褪色發藍的老式眉色進行轉色修飾，改後就像眉粉輕輕掃過一樣柔美自然。"
+      },
+      {
+        id: "b-p8", type: "photo", filter: "mist", tag: "粉霧眉特輯", date: "2022 / 05",
+        title: "母親感恩月・三款自然粉霧眉精選",
+        src: "assets/demi/brow-mothers-day.jpg",
+        caption: "細膩漸變就像眉粉輕掃過一般，不論年輕女孩或媽媽們都能找到最襯氣色的溫柔眉型。"
+      },
+      {
+        id: "b-p9", type: "photo", filter: "mist", tag: "單眉特寫", date: "2022 / 01",
+        title: "黛咪手作粉霧眉・柔和單眉特寫",
+        src: "assets/demi/brow-mist-peach.jpg",
+        caption: "純手作細膩上色，邊界柔和自然，素顏出門依然精神飽滿。"
+      },
+      {
+        id: "b-p10", type: "photo", filter: "mist", tag: "作品合輯", date: "2021 / 11",
+        title: "四組裸妝粉霧眉實拍合輯",
+        src: "assets/demi/brow-4grid-demi.jpg",
+        caption: "集結四位不同臉型與眉型需求的客製作品，每一對眉毛都是專屬比例設計。"
+      },
+      {
+        id: "b-p11", type: "photo", filter: "fix", tag: "補眉對比", date: "2021 / 11",
+        title: "改眉・補眉前後對比實拍",
+        src: "assets/demi/brow-redo-ba.jpg",
+        caption: "柔和補強稀疏空洞與褪色眉尾，讓整體眉型重新恢復對稱立體。"
+      },
+      {
+        id: "b-p12", type: "photo", filter: "lash", tag: "角蛋白美睫", date: "2020 / 05",
         title: "韓國 nunu 獨家角蛋白上毛流捲翹術",
         src: "assets/demi/lash-keratin.jpg",
         caption: "運用自身原生睫毛呈現自然向上捲翹的清爽弧度，不化妝也能眼神亮麗有精神。"
